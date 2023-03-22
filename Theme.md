@@ -13,4 +13,4 @@ So I decided to come up with a theme based on this wad pack.
 This wad has a lot of imagery that resembles a religious undertone. So, for the theme, I decided to go with **a church setting**!!
 
 # The Story:
-The story follows the player as they explore an abandoned church they plan to loot, but they encounter traps and monsters, making it clear that the church may not be as abandoned as they thought. As the player explores deeper, the church becomes more alive. It is unknown whether this is supernatural, or if an individual is behind this.
+The story follows the player as they explore an abandoned church they plan to loot, but they encounter traps and monsters, making it clear that the church may not be as abandoned as they thought. As the player explores deeper, the church becomes more alive. It is unknown whether this is supernatural, or if an individual is behind this. In order to solve its mysteries and dig deeper into the church, they will have to open doors by fighting monsters or solving puzzles. 
