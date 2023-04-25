@@ -1,0 +1,6 @@
+(Video In-Progress! Instead, here's some screenshots!)
+![AdventureSC1](https://user-images.githubusercontent.com/124026838/234425559-384a5d1e-0dc5-4cbd-a98d-dfbbc0837538.png)
+![AdventureSC2](https://user-images.githubusercontent.com/124026838/234425565-b1484957-a89d-42cd-8be3-e55ee6f1a31e.png)
+![AdventureSC3](https://user-images.githubusercontent.com/124026838/234425572-878bf8e5-2482-4a45-b6de-a4d4d118c5e8.png)
+![AdventureSC4](https://user-images.githubusercontent.com/124026838/234425579-b8bb8d25-4213-4ab4-beb4-7a9d3a4dc258.png)
+![AdventureSC5](https://user-images.githubusercontent.com/124026838/234425587-c9653e19-fcd9-4a03-8449-23410b5a0a6f.png)
