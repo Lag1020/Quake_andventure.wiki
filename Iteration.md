@@ -1,10 +1,10 @@
 # Balance Changes
-I made some changes to the enemy distributions and archetypes. One prime example was replacing a lot of the monster_enforcer with the monster_army, and removing enemies when it felt like there were a lot of them in one room. In turn, I also removed a lot of the health pick-ups that were scattered within the map.
+One of the most frequent feedback I received was the difficulty. For that, I made some changes to the enemy distributions and archetypes. One prime example was replacing a lot of the monster_enforcer with the monster_army, and removing enemies when it felt like there were a lot of them in one room. In turn, I also removed a lot of the health pick-ups that were scattered within the map.
 
 ## Previous Screenshots
 
 ![Adventure2](https://github.com/Lag1020/Quake_andventure/assets/124026838/2b283792-4a91-4836-9a4a-351fe2e14e39)
-![Adventure4](https://github.com/Lag1020/Quake_andventure/assets/124026838/838d397b-7ee3-4632-a727-6bfab6445474)# 
+![Adventure4](https://github.com/Lag1020/Quake_andventure/assets/124026838/838d397b-7ee3-4632-a727-6bfab6445474)
 
 ## Updated Screenshots
 
