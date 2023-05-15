@@ -1,7 +1,7 @@
 # Process
 
 I was not able to watch the advanced lighting tutorials by dumptruck_ds before I finished the textures, so I wouldn't know what techniques they used. 
-For most of the lighting, I used torches as I thought it fit well with the aesthetic of my level. I wanted to use textures that convey the feeling of "broken" or "abandonment", so I looked up some textures and went with the one's I listed on my wiki page and the rogue wads. For the bigger section, I used "lighter" textures, to give the feeling of importance to those specific sections, as if despite being abandoned, those parts of the church were well preserved somehow.
+For most of the lighting, I used torches as I thought it fit well with the aesthetic of my level. I wanted to use textures that convey the feeling of "broken" or "abandonment", so I looked up some textures and went with the one's I listed on my Credits wiki page and the rogue wads. For the bigger section, I used "lighter" textures, to give the feeling of importance to those specific sections, as if despite being abandoned, those parts of the church were well preserved somehow.
 
 # Screenshots
 
